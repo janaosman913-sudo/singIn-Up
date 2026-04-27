@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Log In</title>
+</head>
+<body>
+    
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Login</title>
+    <link rel="icon" href="icon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="login-page">
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+    <div class="nav-logo">Bon Appétit</div>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Search</a></li>
+        <li><a href="#">Compare</a></li>
+        <li><a href="#">Profile</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Recipes</a></li>
+        <li><a href="#">Sign Up</a></li>
+        <li><a href="#">Gallery</a></li>
+    </ul>
+</nav>
+
+<div class="page">
+
+```
+<div class="form-side">
+    <div class="wrapper">
+        <h1>Login</h1>
+    </div>
+
+    <form id="login-form">
+
+        <div>
+            <label for="email-input">
+                <span>@</span>
+            </label>
+            <input type="email" id="email-input" placeholder="Enter your email...">
+        </div>
+
+        <div>
+            <label for="password-input">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3">
+                    <path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Z"/>
+                </svg>
+            </label>
+            <input type="password" id="password-input" placeholder="Enter your password...">
+        </div>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p>Don't have an account? <a href="index.html">Sign Up</a></p>
+</div>
+
+<div class="image-side"></div>
+```
+
+</div>
+
+
+
+<footer class="footer">
+    <p>2026 Final Project, All rights are reserved to Bon Appétit Team</p>
+</footer>
+
+
+
+<script>
+const form = document.getElementById("login-form");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email-input").value.trim();
+    const password = document.getElementById("password-input").value;
+
+    if (email === "" || password === "") {
+        alert("Please fill in all fields");
+        return;
+    }
+
+    if (!email.includes("@") || !email.includes(".")) {
+        alert("Enter a valid email");
+        return;
+    }
+
+    alert("Login successful!");
+});
+</script>
+
+</body>
+</html>
+</body>
+</html>
